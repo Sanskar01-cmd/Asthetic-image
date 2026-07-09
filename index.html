@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery · dark & green</title>
+  
+  <!-- ============================================================ -->
+  <!-- HIGHLIGHT: <link> tag linking to index.css                   -->
+  <!-- ============================================================ -->
+  <link rel="stylesheet" href="index.css" />
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="gallery-header">
+    <div class="header-left">
+      <h1><i class="fas fa-images" style="color: #6a9c89;"></i> Image Gallery</h1>
+    </div>
+    <div class="header-right">
+      <button id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+    </div>
+  </header>
+
+  <!-- FILTER & SEARCH -->
+  <section class="controls">
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="cars">Cars</button>
+      <button class="filter-btn" data-filter="animals">Animals</button>
+    </div>
+    <div class="search-wrapper">
+      <input type="text" id="searchInput" placeholder="Search by category..." />
+      <i class="fas fa-search"></i>
+    </div>
+  </section>
+
+  <!-- GALLERY GRID -->
+  <main class="gallery-grid" id="galleryGrid"></main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="close-btn" id="closeLightbox"><i class="fas fa-times"></i></button>
+      <button class="nav-btn prev-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+      <button class="nav-btn next-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+      <div class="lightbox-image-wrapper">
+        <img src="" alt="lightbox image" id="lightboxImg" />
+        <div class="caption" id="lightboxCaption">Image title</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- HIGHLIGHT: <script> tag linking to index.js                  -->
+  <!-- ============================================================ -->
+  <script src="index.js"></script>
+</body>
+</html>
